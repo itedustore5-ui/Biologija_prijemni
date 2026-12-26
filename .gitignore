@@ -1,0 +1,16 @@
+# Skenirane strane, PDF-ovi i slike sa telefona ne idu na Git
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.heic
+# (slike uz pitanja su izuzetak)
+!pitanja/slike/*
+
+# Rezervne kopije napretka
+napredak-prijemni-*.json
+
+# Pravi se na Renderu
+node_modules/
+dist/
+.env
